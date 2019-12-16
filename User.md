@@ -21,4 +21,4 @@
 ## Methods
 ### tests_by_level(level)
 Returns all `Test` where test level equal `level` param
-> level is model `Test` scope
+> method level is model `Test` scope
