@@ -7,16 +7,16 @@
 ## Relations
 ### Has many
 * user_tests
-** dependent: destroy
+* * dependent: destroy
 * tests
-** through: `user_tests`
+* * through: `user_tests`
 * own_test
-** over class `Test`
-** by foreign key `author_id`
+* * over class `Test`
+* * by foreign key `author_id`
 
 ## Validations
 * email
-** presence
+* * presence
 
 ## Methods
 ### tests_by_level(level)
